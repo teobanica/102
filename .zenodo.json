@@ -1,0 +1,29 @@
+{
+  "title": "Vanishing ideals in Arf affine spaces",
+  "description": "We study the affine spaces obtained by dropping the 2 normalization equations of the noncommutative Arf spheres. Finite matrices arbitrarily close to the origin recover every affine crossing ideal, with testing sizes polynomial in the degree, except in one exceptional case, where we classify the irreducible points and compute the exact testing size, which grows exponentially. We also compute the exact size in the 2 extreme cases when there are enough coordinates, describe the vanishing ideals of projective cones, and transfer local matrix tests to whole families of affine manifolds. For the spheres we prove an embedding into a skew Laurent algebra over a graph product, over every field. This settles the question of matrix separation and gives polynomial size tests. Over the complex numbers we also determine what is seen near a scalar point and near its permutation multiples. The record contains the paper and the Python programs used for the computations.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "GPT 6.3"
+    },
+    {
+      "name": "Opus 5.5"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "noncommutative affine spaces",
+    "noncommutative spheres",
+    "Arf semigroups",
+    "vanishing ideals",
+    "matrix points",
+    "graph products",
+    "trace monoids",
+    "residual finite dimensionality"
+  ]
+}
